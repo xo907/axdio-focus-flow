@@ -1,0 +1,27 @@
+.ff { --ff: #f97316; max-width: 520px; margin: 0 auto; padding: 32px 20px 48px; display: flex; flex-direction: column; align-items: center; gap: 24px; }
+.ff[data-mode="short"], .ff[data-mode="long"] { --ff: #22c55e; }
+.ff-ring { position: relative; width: min(280px, 72vw); aspect-ratio: 1; }
+.ff-ring svg { width: 100%; height: 100%; }
+.ff-track, .ff-bar { fill: none; stroke-width: 12; }
+.ff-track { stroke: var(--elev-2); }
+.ff-bar { stroke: var(--ff); stroke-linecap: round; transition: stroke-dashoffset .5s linear, stroke .3s; }
+.ff-mid { position: absolute; inset: 0; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 4px; }
+.ff-mode { color: var(--ff); font-weight: 700; text-transform: uppercase; letter-spacing: .08em; font-size: 13px; }
+.ff-time { font-size: 56px; font-weight: 800; font-variant-numeric: tabular-nums; color: var(--text); }
+.ff-round { color: var(--text-3); font-size: 13px; min-height: 1em; }
+.ff-btns { display: flex; gap: 10px; flex-wrap: wrap; justify-content: center; }
+.ff-btn { border: 1px solid var(--line); background: var(--elev); color: var(--text); border-radius: 999px; padding: 10px 20px; font-weight: 700; cursor: pointer; font-size: 14px; }
+.ff-btn:hover { background: var(--elev-2); }
+.ff-main { background: var(--ff); border-color: transparent; color: #fff; min-width: 140px; }
+.ff-main:hover { background: var(--ff); filter: brightness(1.1); }
+.ff-week { display: flex; gap: 10px; align-items: flex-end; }
+.ff-day { display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 12px; color: var(--text-3); }
+.ff-col { width: 22px; height: 64px; background: var(--elev); border-radius: 6px; display: flex; align-items: flex-end; overflow: hidden; }
+.ff-col i { display: block; width: 100%; background: var(--ff); border-radius: 6px; }
+.ff-day b { color: var(--text-2); min-height: 1em; font-weight: 600; }
+.ff-today { color: var(--text-2); margin: 0; text-align: center; }
+.ff-prefs { width: 100%; background: var(--elev); border-radius: 12px; padding: 12px 16px; color: var(--text-2); }
+.ff-prefs summary { cursor: pointer; font-weight: 700; color: var(--text); }
+.ff-prefs label { display: flex; align-items: center; gap: 8px; margin-top: 10px; }
+.ff-prefs input[type="number"] { width: 64px; background: var(--elev-2); color: var(--text); border: 1px solid var(--line); border-radius: 6px; padding: 4px 6px; }
+@media (prefers-reduced-motion: reduce) { .ff-bar { transition: none; } }

@@ -1,0 +1,15 @@
+{
+  "id": "focus-flow",
+  "name": "Focus Flow",
+  "version": "1.0.0",
+  "description": "A focus timer that works with your music. Start a 25-minute focus session and your music plays; when it's time for a break, the music pauses, and it starts again when you go back to work. Long breaks every few rounds, a count of today's sessions and a week at a glance.",
+  "author": "xo907",
+  "license": "MIT",
+  "homepage": "https://github.com/xo907/axdio-focus-flow",
+  "axdio": "2.12.0",
+  "api": 2,
+  "category": "player",
+  "tags": ["focus", "pomodoro", "timer", "productivity", "study"],
+  "icon": "store/icon.png",
+  "app": { "scripts": ["focus-flow.js"], "styles": ["focus-flow.css"] }
+}
